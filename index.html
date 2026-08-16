@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#8FAF9D">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="assets/icons/icon-192.png">
-  <script>(function(){try{var s=JSON.parse(localStorage.getItem('lessonpilot.state.v2')||'null'),m=s&&s.settings&&s.settings.theme;document.documentElement.dataset.theme=m==='dark'?'moonlit-forest':(['forest-library','treehouse-atelier','moonlit-forest'].includes(m)?m:'forest-library')}catch(e){document.documentElement.dataset.theme='forest-library'}})()</script>
+  <script>(function(){try{var s=JSON.parse(localStorage.getItem('lessonpilot.state.v2')||'null'),m=s&&s.settings&&(s.settings.theme||s.settings.themeId);if(m==='treehouse-atelier')m='plain';document.documentElement.dataset.theme=m==='dark'?'moonlit-forest':(['forest-library','treehouse-workshop','moonlit-forest','plain'].includes(m)?m:'forest-library')}catch(e){document.documentElement.dataset.theme='forest-library'}})()</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -48,12 +48,14 @@
   <input id="pdf-input" type="file" accept="application/pdf" hidden>
   <input id="import-input" type="file" accept="application/json,.json" hidden>
   <script src="js/storage.js"></script>
+  <script src="js/persistence.js"></script>
   <script src="js/materials.js"></script>
   <script src="js/timer.js"></script>
   <script src="js/app.js"></script>
   <script src="js/forest-themes.js"></script>
   <script src="js/forest-library-layout.js"></script>
   <script src="js/moonlit-forest-layout.js"></script>
+  <script src="js/treehouse-workshop-layout.js"></script>
   <script src="js/navigation-folders.js"></script>
   <script src="js/ru-complete.js"></script>
   <script src="js/pwa.js"></script>
