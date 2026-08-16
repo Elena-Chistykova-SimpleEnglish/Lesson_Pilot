@@ -1,6 +1,6 @@
 {
-  "name": "LessonPilot — Teacher Workspace",
-  "short_name": "LessonPilot",
+  "name": "Lesson Planner — Teacher Workspace",
+  "short_name": "Lesson Planner",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
