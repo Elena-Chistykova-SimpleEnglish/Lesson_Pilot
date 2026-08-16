@@ -4,7 +4,7 @@
     {id:'forest-library',mode:'light',ru:'Лесная библиотека',en:'Forest Library',ruDesc:'Светлая акварельная библиотека среди деревьев.',enDesc:'A bright watercolor library among the trees.',preview:'assets/visual-corrections/theme-preview-forest-library.png'},
     {id:'treehouse-workshop',mode:'light',ru:'Домик-мастерская',en:'Treehouse Workshop',ruDesc:'Светлая творческая мастерская внутри живого дерева.',enDesc:'A bright creative studio inside a living tree.',preview:'assets/treehouse-workshop/treehouse-workshop-reference.png'},
     {id:'moonlit-forest',mode:'dark',ru:'Лунный лес',en:'Moonlit Forest',ruDesc:'Ночной акварельный лес со светящимися акцентами.',enDesc:'A moonlit watercolor forest with glowing details.',preview:'assets/visual-corrections/theme-preview-moonlit-forest.png'},
-    {id:'plain',mode:'light',ru:'Чистая',en:'Plain',ruDesc:'Спокойный минималистичный интерфейс без декоративного леса.',enDesc:'A calm minimal interface without forest decoration.',preview:'assets/visual-corrections/theme-preview-treehouse-atelier.png'}
+    {id:'plain',mode:'light',ru:'Чистая',en:'Plain',ruDesc:'Спокойный минималистичный интерфейс без декоративного леса.',enDesc:'A calm minimal interface without forest decoration.',preview:'assets/visual-corrections/theme-preview-plain.png'}
   ];
   window.LP_THEMES=THEMES;
   const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(_){return null}},language=()=>document.documentElement.lang==='ru'?'ru':'en';
