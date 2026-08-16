@@ -1,0 +1,24 @@
+/* Final 4:3 overrides are isolated so they win over theme desktop/tablet rules. */
+@media (min-width:900px) and (max-width:1500px) and (min-aspect-ratio:6/5) and (max-aspect-ratio:8/5){
+  [data-theme="moonlit-forest"] body[data-view="home"]{overflow:hidden}
+  [data-theme="moonlit-forest"] body[data-view="home"] #app{width:100%!important;height:100vh!important;min-height:0!important;overflow:hidden!important}
+  .moonlit-home .main-paper{background:transparent url('../assets/moonlit-forest/moonlit-paper-card.png') center/contain no-repeat!important}
+  [data-theme="moonlit-forest"] body[data-view="home"] .moonlit-pip{position:fixed!important;left:7%!important;right:auto!important;top:auto!important;bottom:2.5%!important;width:235px!important;height:255px!important;display:flex!important;align-items:flex-end!important;transform:none!important}
+  [data-theme="moonlit-forest"] body[data-view="home"] .moonlit-pip img{width:220px!important;max-height:none!important;margin:0!important}
+  [data-theme="moonlit-forest"] body[data-view="home"] .moonlit-pip .pip-bubble{position:absolute!important;left:112px!important;top:2px!important;width:135px!important;transform:none!important}
+  [data-theme="treehouse-workshop"] body[data-view="home"]{overflow:hidden}
+  [data-theme="treehouse-workshop"] body[data-view="home"] #app{width:100%!important;height:100vh!important;min-height:0!important;overflow:hidden!important}
+  .workshop-home{display:block!important;position:relative!important;width:100%!important;max-width:none!important;height:100vh!important;min-height:0!important;padding:0!important;overflow:hidden!important}
+  .workshop-nav{position:absolute!important;left:1.2%!important;top:2%!important;width:17%!important;display:grid!important}
+  .workshop-brand{min-height:118px!important;padding:12px!important}.workshop-plaque{min-height:46px!important}
+  .workshop-bench{position:absolute!important;left:22%!important;right:2%!important;top:2%!important;width:auto!important;height:190px!important;min-height:0!important;display:flex!important;overflow:visible!important}
+  .workshop-object{width:clamp(180px,18vw,275px)!important}
+  .workshop-board{position:absolute!important;left:29%!important;top:27%!important;width:45%!important;height:56%!important;min-height:0!important;padding:30px 38px!important;box-sizing:border-box!important;overflow:hidden!important}
+  .workshop-board .page-head{margin-bottom:5px!important}.workshop-board .dashboard-primary,.workshop-board>.section-card{margin:4px 0!important;padding:8px 10px!important;max-height:115px!important;overflow:hidden!important}
+  .workshop-weather{position:absolute!important;left:auto!important;right:3%!important;top:28%!important;width:22%!important;padding:12px!important}
+  .workshop-clock{position:absolute!important;left:auto!important;right:9%!important;bottom:5%!important;width:124px!important;height:124px!important;border-width:8px!important}
+  [data-theme="treehouse-workshop"] body[data-view="home"] .workshop-pip{position:fixed!important;left:7%!important;right:auto!important;top:auto!important;bottom:2.5%!important;width:235px!important;height:255px!important;display:flex!important;align-items:flex-end!important;justify-content:flex-start!important}
+  [data-theme="treehouse-workshop"] body[data-view="home"] .workshop-pip img{width:220px!important;max-height:none!important;margin:0!important}
+  [data-theme="treehouse-workshop"] body[data-view="home"] .workshop-pip .pip-bubble{position:absolute!important;left:112px!important;top:2px!important;width:135px!important}
+  [data-theme="treehouse-workshop"] body[data-view="home"] .workshop-pip .pip-collapse{right:5px!important;top:0!important}
+}
